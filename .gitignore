@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+mechanic-app/src/data/
+mechanic-app/server/mock/data/
